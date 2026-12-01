@@ -1318,5 +1318,21 @@
    "Managed product (Zep Cloud) is commercial/closed; open-source Community Edition deprecated April 2025 in favor of Graphiti",
    "Treat acquisition claim as unconfirmed"
   ]
- }
+ },
+ {
+  "name": "gAgent",
+  "vendor": "LISV, Université Paris-Saclay, UVSQ",
+  "url": "https://codeberg.org/hdd-robot/gAgent",
+  "description": "C++17 multi-agent framework combining FIPA communication, symbolic planning and LLM-based agents.",
+  "license": "GPL-3.0",
+  "category": "framework",
+  "verified": true,
+  "source_url": "https://codeberg.org/hdd-robot/gAgent",
+  "status": "active",
+  "gotchas": [
+    "Research-oriented framework",
+    "Requires C++ development experience",
+    "LLMs are optional"
+  ]
+}
 ]

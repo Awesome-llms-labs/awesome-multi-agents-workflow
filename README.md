@@ -154,6 +154,8 @@ Benchmarks that measure multi-agent collaboration, coordination, negotiation, an
 
 Shared memory, message layers, checkpointing, and state tooling that agents use to coordinate.
 
+- [Alook](https://github.com/alookai/alook) — ✅ verified 2026-12-07. Shared channels for people and locally running coding agents to coordinate. Gotchas: Users bring their own agent runtimes and model access.
+
 - [AgentMail](https://www.agentmail.to/) — ✅ verified 2026-09-29. Email infrastructure built specifically for AI agents: programmatic inboxes (thousands of unique addresses via API), full send/receive, native threading, allowlists/blocklists, webhooks + WebSockets for event-driven agent communication. Gotchas: Commercial hosted product (official site agentmail.to; free tier with 3 inboxes); Coordination angle: gives each agent its own identity for async two-way messaging.
 - [Cognee](https://github.com/topoteretes/cognee) — ✅ verified 2026-09-29. Open-source memory control plane for agents: an Extract-Cognify-Load pipeline builds a self-hosted typed knowledge graph (Kuzu/LanceDB/SQLite) plus vector + relational stores so agents share persistent long-term memory across sessions. Gotchas: Apache-2.0; Emphasizes cross-agent knowledge sharing, tenant isolation, traceability/audit; ~30k stars; Commercial Cognee Cloud tier exists.
 - [Graphiti](https://github.com/getzep/graphiti) — ✅ verified 2026-09-29. Zep's open-source temporal knowledge-graph engine for AI agents: incrementally builds bi-temporal entity/fact graphs (Neo4j, FalkorDB, Neptune) with hybrid semantic + BM25 + graph-traversal retrieval, no LLM calls at query time. Gotchas: See the official source for current details..

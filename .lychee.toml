@@ -18,6 +18,7 @@ exclude = [
   "https://chat.mistral.ai",  # 403 to automated checks; live for humans
   "smythos\\.com",  # 500 to automated checks; live for humans
   "https://www.servicenow.com/community/",  # 403 to automated checks; PDF is live for humans
+  "https://nanda.media.mit.edu",  # intermittent timeouts from CI runners; live for humans
 ]
 # Be lenient with rate-limited hosts; retry before failing.
 max_retries = 3

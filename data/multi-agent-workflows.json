@@ -151,6 +151,22 @@
   ]
  },
  {
+  "name": "RocketRide",
+  "vendor": "rocketride-org",
+  "url": "https://github.com/rocketride-org/rocketride-server",
+  "description": "Open source AI meta-harness with a C++ runtime where RocketRide's own agent and CrewAI, LangChain, LlamaIndex and Deep Agents agent nodes run side by side in one pipeline, each with its own model from 20 providers, including local models through Ollama.",
+  "license": "MIT",
+  "category": "framework",
+  "verified": true,
+  "source_url": "https://github.com/rocketride-org/rocketride-server",
+  "status": "active",
+  "gotchas": [
+   "Official repository metadata confirms MIT license; actively developed",
+   "Framework agents run as nodes rebuilt from node settings, not existing framework code run unchanged",
+   "Python and TypeScript SDKs, CLI and built-in MCP server; managed cloud also available"
+  ]
+ },
+ {
   "name": "Semantic Kernel",
   "vendor": "Microsoft",
   "url": "https://github.com/microsoft/semantic-kernel",

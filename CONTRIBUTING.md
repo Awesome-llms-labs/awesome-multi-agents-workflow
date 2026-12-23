@@ -42,3 +42,7 @@ Thanks for helping keep this the most current directory of multi-agent workflow 
 - Vendor claims stay labeled as vendor claims ("vendor claims", "reported by community sources").
 - Entries are stamped with their verification date; never guess a number. If the official page is ambiguous, mark it `⚠️ unverified`.
 - For papers, link the canonical version (arXiv or proceedings) and note the venue/year inline.
+
+## Link checks
+
+PR CI checks only the links your PR adds or changes with [lychee](https://github.com/lycheeverse/lychee); those must resolve. Dead links already in the list don't block your PR: a weekly scan keeps them in a single "Dead links report" issue for maintainers.

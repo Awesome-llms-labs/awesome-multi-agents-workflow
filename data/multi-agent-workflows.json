@@ -917,6 +917,20 @@
   ]
  },
  {
+  "name": "Agon",
+  "vendor": "University of Maryland / CUHK / Stanford",
+  "url": "https://arxiv.org/abs/2606.24177",
+  "description": "Omnidisciplinary research system built on Prompt Economy. Its 18 agent roles use 230.6 KiB of prompts in total and run generate-and-review loops from idea to proposal, experiment, and paper.",
+  "license": "n/a",
+  "category": "research",
+  "verified": true,
+  "source_url": "https://arxiv.org/abs/2606.24177",
+  "status": "active",
+  "gotchas": [
+   "arXiv preprint (2026); code at AutoResearch-Factory/Agon; ran across more than ten research fields without code changes, with the longest run going 30 days unattended"
+  ]
+ },
+ {
   "name": "AutoAgents",
   "vendor": "academia",
   "url": "https://arxiv.org/abs/2309.17288",
@@ -942,6 +956,20 @@
   "status": "active",
   "gotchas": [
    "Paper + repo (microsoft/autogen); using arXiv URL"
+  ]
+ },
+ {
+  "name": "AutoNumerics",
+  "vendor": "University of Maryland",
+  "url": "https://arxiv.org/abs/2602.17607",
+  "description": "Multi-agent pipeline for scientific computing: Formulator, Planner, Coder, and Critic agents turn a natural-language PDE description into a classical numerical solver and check it with residual-based self-verification.",
+  "license": "n/a",
+  "category": "research",
+  "verified": true,
+  "source_url": "https://arxiv.org/abs/2602.17607",
+  "status": "active",
+  "gotchas": [
+   "arXiv preprint (2026); code at Daviddjddu/Autonumerics"
   ]
  },
  {
@@ -1166,6 +1194,20 @@
   "status": "active",
   "gotchas": [
    "ACL 2025 (arXiv:2503.01935); original repo ulab-uiuc/MARBLE, also mirrored at MultiagentBench/MARBLE; repo license not confirmed"
+  ]
+ },
+ {
+  "name": "PerspectiveGap",
+  "vendor": "University of Maryland / CUHK / Stanford",
+  "url": "https://arxiv.org/abs/2606.08878",
+  "description": "PerspectiveGap is the first benchmark for multi-agent orchestration prompt writing. Across 110 scenarios and 10 loop topologies, a model assigns information fragments to sub-agent roles and writes the sub-agent prompts.",
+  "license": "n/a",
+  "category": "benchmark",
+  "verified": true,
+  "source_url": "https://arxiv.org/abs/2606.08878",
+  "status": "active",
+  "gotchas": [
+   "arXiv preprint (2026); code at WhymustIhaveaname/PerspectiveGap (MIT), data at sun1245/PerspectiveGap on Hugging Face"
   ]
  },
  {

@@ -1406,5 +1406,61 @@
     "Requires C++ development experience",
     "LLMs are optional"
   ]
-}
+},
+ {
+  "name": "AgonAlpha",
+  "vendor": "CUHK / University of Maryland",
+  "url": "https://arxiv.org/abs/2608.11250",
+  "description": "Multi-agent alpha-mining system built on Prompt Economy. It combines verified artifact search, a fresh-context adversarial reviewer with re-execution and veto authority, and pending-aware parallel budget allocation.",
+  "license": "MIT",
+  "category": "research",
+  "verified": true,
+  "source_url": "https://arxiv.org/abs/2608.11250",
+  "status": "active",
+  "gotchas": [
+    "arXiv preprint (2026); code at AutoResearch-Factory/AgonAlpha (MIT); on WorldQuant BRAIN, 17 of 60 submissions across 5 users and 6 model backends reached SPECTACULAR, with Fitness up to 9.50 and Sharpe up to 3.48"
+  ]
+ },
+ {
+  "name": "AutoSR",
+  "vendor": "University of Maryland / CUHK",
+  "url": "https://arxiv.org/abs/2608.16876",
+  "description": "Multi-agent symbolic regression system that searches Research States with proposer and reviewer agents under progressive-widening MCTS and asynchronous WU-UCT.",
+  "license": "MIT",
+  "category": "research",
+  "verified": true,
+  "source_url": "https://arxiv.org/abs/2608.16876",
+  "status": "active",
+  "gotchas": [
+    "arXiv preprint (2026); code at AutoResearch-Factory/AutoSR (MIT Claude Code plugin) and web app at https://autosr.app"
+  ]
+ },
+ {
+  "name": "OptimAI",
+  "vendor": "University of Maryland",
+  "url": "https://arxiv.org/abs/2504.16918",
+  "description": "Multi-agent system that models and solves optimization problems from natural language. Formulator, Planner, Coder, Code Critic, and Decider/Verifier agents schedule candidates with UCB and reach 88.1% accuracy on NLP4LP and 82.3% on Optibench.",
+  "license": "n/a",
+  "category": "research",
+  "verified": true,
+  "source_url": "https://arxiv.org/abs/2504.16918",
+  "status": "active",
+  "gotchas": [
+    "arXiv preprint (2025); no public code repository"
+  ]
+ },
+ {
+  "name": "SciΠvot",
+  "vendor": "University of Maryland",
+  "url": "https://arxiv.org/abs/2610.21082",
+  "description": "Benchmark of 248 Principal Investigator judgment items from six months of real research. Senior researchers corrected LLM agents across 26 projects and 6 fields. Four of five frontier models score below random, the best model reaches 63.5%, and new researchers reach 73.4%.",
+  "license": "CC-BY-4.0",
+  "category": "benchmark",
+  "verified": true,
+  "source_url": "https://arxiv.org/abs/2610.21082",
+  "status": "active",
+  "gotchas": [
+    "arXiv preprint (2026); code at AutoResearch-Factory/SciPIvot (CC-BY-4.0), dataset at sun1245/SciPIvot on Hugging Face"
+  ]
+ }
 ]

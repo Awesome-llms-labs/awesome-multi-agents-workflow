@@ -245,12 +245,12 @@
  {
   "name": "Flowise",
   "vendor": "FlowiseAI",
-  "url": "https://flowiseai.com/",
+  "url": "https://github.com/FlowiseAI/Flowise",
   "description": "Visual drag-and-drop builder for agentic systems — multi-agent systems, chat assistants, RAG — deployable as API/SDK/embed; managed Flowise Cloud with Free/Starter/Pro tiers.",
   "license": "Apache-2.0 (OSS core); proprietary (Cloud)",
   "category": "platform",
   "verified": true,
-  "source_url": "https://flowiseai.com/",
+  "source_url": "https://github.com/FlowiseAI/Flowise",
   "status": "commercial",
   "gotchas": [
    "IMPORTANT: FlowiseAI archived the OSS GitHub repo on 2026-08-13 and wound the project down (support ended 2026-08-31)",

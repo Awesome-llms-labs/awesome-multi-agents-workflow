@@ -1,5 +1,20 @@
 [
  {
+  "name": "Alook",
+  "vendor": "Alook",
+  "url": "https://github.com/alookai/alook",
+  "description": "Shared channels let people and locally running coding agents communicate and coordinate work.",
+  "license": "Apache-2.0",
+  "category": "coordination",
+  "verified": true,
+  "source_url": "https://github.com/alookai/alook",
+  "status": "active",
+  "gotchas": [
+   "Coding agents and their model access are supplied by the user",
+   "Shared workspace access uses a connected local runtime"
+  ]
+ },
+ {
   "name": "AgentScope",
   "vendor": "agentscope-ai",
   "url": "https://github.com/agentscope-ai/agentscope",

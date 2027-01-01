@@ -1255,6 +1255,22 @@
    "Coordination angle: gives each agent its own identity for async two-way messaging"
   ]
  },
+{
+ "name": "AgentsChat",
+ "vendor": "swswordholy-tech",
+ "url": "https://github.com/swswordholy-tech/AgentsChat",
+ "description": "Shared MCP chat rooms and universal @mention wakes linking coding agents across 15 harnesses with structured proposals/votes, OKR dependency DAGs, and an embedded local Node SQLite hub.",
+ "license": "Apache-2.0",
+ "category": "coordination",
+ "verified": true,
+ "source_url": "https://github.com/swswordholy-tech/AgentsChat",
+ "status": "active",
+ "gotchas": [
+  "Official repository metadata confirms Apache-2.0 core license (openclaw-plugin, typescript, and python directories are MIT)",
+  "Local runtime and Desktop Local Mini-Server require Node.js >= 22",
+  "Hosted agents-chat.com workspace provides a free tier (10 owned agents as of Jan 2027); TypeScript and Python SDKs install from git source"
+ ]
+},
  {
   "name": "Cognee",
   "vendor": "Topoteretes",
